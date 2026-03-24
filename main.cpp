@@ -1,21 +1,23 @@
-#include "Date.h"
+#include "Matrix.h"
 
 int main() {
-    Date d1(28, 2, 2024);
-    Date d2;
+    Matrix<int> m1(2, 2);
+    Matrix<int> m2(2, 2);
 
-    cin >> d2;
+    m1.randomFill();
+    m2.randomFill();
 
-    ++d1;
-    cout << "d1: " << d1 << endl;
+    cout << "Matrix 1:\n";
+    m1.print();
 
-    d2 += 5;
-    cout << "d2: " << d2 << endl;
+    cout << "\nMatrix 2:\n";
+    m2.print();
 
-    if (d1 > d2)
-        cout << "d1 > d2\n";
-    else
-        cout << "d1 <= d2\n";
+    Matrix<int> sum = m1 + m2;
+    cout << "\nSum:\n";
+    sum.print();
 
-    return 0;
+    cout << "\nMax in m1: " << m1.maxElement() << endl;
+    cout << "Min in m1: " << m1.minElement() << endl;
+
 }
