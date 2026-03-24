@@ -1,5 +1,0 @@
-Number of characters: 25
-Number of lines: 1
-Number of vowels: 5
-Number of consonants: 10
-Number of digits: 5

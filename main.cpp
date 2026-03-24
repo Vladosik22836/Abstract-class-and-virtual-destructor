@@ -1,23 +1,21 @@
-﻿#include "Building.h"
-#include "common.h"
+#include "Date.h"
 
 int main() {
+    Date d1(28, 2, 2024);
+    Date d2;
 
-    Person p1("Ivan Petrenko", 25);
-    Person p2("Olena Shevchenko", 31);
-    Person p3("Max Bondarenko", 19);
+    cin >> d2;
 
-    Apartment a1(12, 3);
-    a1.addResident(p1);
-    a1.addResident(p2);
+    ++d1;
+    cout << "d1: " << d1 << endl;
 
-    Apartment a2(25, 5);
-    a2.addResident(p3);
+    d2 += 5;
+    cout << "d2: " << d2 << endl;
 
-    Building house("Soborna 15, Vinnytsia");
+    if (d1 > d2)
+        cout << "d1 > d2\n";
+    else
+        cout << "d1 <= d2\n";
 
-    house.addApartment(a1);
-    house.addApartment(a2);
-
-    house.print();
+    return 0;
 }
