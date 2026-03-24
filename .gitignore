@@ -1,2 +1,8 @@
+# Visual Studio
 .vs/
-*.vsidx
+x64/
+Debug/
+*.obj
+*.log
+*.ilk
+*.pdb
